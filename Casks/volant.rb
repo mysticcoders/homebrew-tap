@@ -1,6 +1,6 @@
 cask "volant" do
-  version "0.4.13"
-  sha256 "36f05e6da22a4af2494433ded5ec3771985507a9fc3b012e281f86c73522042d"
+  version "0.4.14"
+  sha256 "981dcb7f693c4c211ec453ff16a0b4ce2440e5252d762308aecd291fdc88af3b"
 
   url "https://usevolant.com/updates/Volant-#{version}.dmg"
   name "Volant"
