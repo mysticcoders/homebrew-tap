@@ -20,4 +20,7 @@ brew tap mysticcoders/tap
 
 ## Updates
 
-Each app's release process updates its entry here; casks are not edited by hand.
+Entries here are not edited by hand.
+
+- **Volant:** its release process updates the cask.
+- **Dragonscan:** a [workflow](.github/workflows/update-dragonscan.yml) checks PyPI every six hours. When there's a new version, it installs and tests it on a Mac, then updates the formula. To update right after a release, run `gh workflow run update-dragonscan.yml -R mysticcoders/homebrew-tap`.
