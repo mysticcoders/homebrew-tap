@@ -14,7 +14,9 @@ brew tap mysticcoders/tap
 
 ## Formulae
 
-None yet.
+| Formula | Install | About |
+| --- | --- | --- |
+| [Dragonscan](https://dragonscan.ai) | `brew install mysticcoders/tap/dragonscan` | Scores how ready a git repository is for AI coding agents, from 0 to 100. Source: [mysticcoders/dragonscan](https://github.com/mysticcoders/dragonscan). |
 
 ## Updates
 
