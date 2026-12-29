@@ -3,8 +3,8 @@ class Dragonscan < Formula
 
   desc "Score how ready a git repository is for AI coding agents"
   homepage "https://dragonscan.ai"
-  url "https://files.pythonhosted.org/packages/01/be/0c7576f2478053ff5b9b4e823122c60b836d59cbb014527e826bd6ee507d/dragonscan-0.3.0.tar.gz"
-  sha256 "28b192e82c902e3687e9f9029227d9ad7ea94dc83d36dd8c2c3e3364be4973d9"
+  url "https://files.pythonhosted.org/packages/d2/ec/a889b735676816ec81c17e068dd47b8ea5022661761bc94a1db9e67f8941/dragonscan-0.3.2.tar.gz"
+  sha256 "c0c73afb37ecd35586d21d1ce6c1b31fb75d37f367a4a1511c0a43e23b591d9b"
   license "Apache-2.0"
 
   depends_on "python@3.14"
